@@ -21,7 +21,7 @@ Python, SpeechRecognition, pyttsx3, PyAudio, Wikipedia API, wttr.in, Anthropic A
 ## 🚀 Run it
 ```bash
 pip install -r requirements.txt
-python shaakal.py
+python shaakal_voice.py
 ```
 
 To enable the AI brain, set your API key first:
